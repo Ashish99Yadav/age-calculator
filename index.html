@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Age Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="dark">
+
+<div class="toggle">
+<button id="toggleMode">🌙</button>
+</div>
+
+<div class="container">
+
+<h1>Age Calculator</h1>
+
+<div class="inputs">
+
+<div class="field">
+<label>Current Date</label>
+<input type="date" id="currentDate">
+</div>
+
+<div class="field">
+<label>Date of Birth</label>
+<input type="date" id="dob">
+</div>
+
+<button onclick="calculateAge()">Calculate</button>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h2 id="years">0</h2>
+<p>Years</p>
+</div>
+
+<div class="card">
+<h2 id="months">0</h2>
+<p>Months</p>
+</div>
+
+<div class="card">
+<h2 id="days">0</h2>
+<p>Days</p>
+</div>
+
+</div>
+
+<div class="birthdayBox">
+
+<h3>🎉 Next Birthday In</h3>
+
+<p id="birthday">--</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
